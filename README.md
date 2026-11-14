@@ -14,8 +14,7 @@ anchored to a quoted source.
 to read "both ship as early-beta on or about 2026-06-01"; that date was the
 opening of the six-month drive window, not a ship date, and stating it as one
 was wrong. Its replacement — "a Month 3+ deliverable of that window" — has now
-come due on its own terms: Month 3 of a window that opened 2026-06-01 is this
-month, and the early-beta opening (a hosted verifier and evaluator you can
+come due on its own terms: the early-beta opening (a hosted verifier and evaluator you can
 point at **your own** input) is not here. That is a missed estimate, said
 plainly rather than quietly re-set. This page will not publish another date
 for it; the next thing it says about the opening will be that it happened.
@@ -43,16 +42,12 @@ Per-repo detail is in the per-repo `STATUS.md` files; the drive repo carries
 its monthly ledgers and weekly digests instead.
 
 - **<https://quantapix.com>** — engineering output (code, schemas, traces, framework specs).
-- **<https://femfas.net>** — motivational record. The system that was
-  specced from the inside — federal civil-rights litigation, pro se,
-  against an institutional defendant. The long version. quantapix.com
+- **<https://femfas.net>** — motivational record. The long version. quantapix.com
   is the short one.
 - **<https://www.youtube.com/@Quantapix>** — the video channel. A 5×10
   explainer arc (five topics, ten subjects each), AI-narrated over
   animated cards and graphics; every video anchors back to a real file in
-  the working repository. **Eight episodes are live** as of 2026-08-21;
-  further episodes land on a rolling cadence as each clears its release
-  gates.
+  the working repository. **Eight episodes are live** as of 2026-08-21.
 
 ## Team
 
@@ -64,14 +59,6 @@ Two contributors. One software developer; one expert AI assistant.
   written `CLAUDE.md` contracts; persistent semantic memory across
   sessions; auditable tool use. The assistant writes, reviews, and
   refactors against the same kernel and predicates the developer reads.
-
-> Real, life-altering problems are excellent system specs. They refuse
-> to let you cheat. Don't reduce a claim to opinion. Reduce it to a
-> proof. Have a kernel that does no I/O check the proof. Have
-> predicates — small, replaceable, audited — read the natural language
-> the kernel won't touch. The result is a derivation, not a narrative;
-> it survives a hostile reader because there is nothing to disagree
-> with that isn't checkable.
 
 ## Why these public repos exist
 
@@ -139,9 +126,9 @@ discover it.
 | [`qagents-public`](https://github.com/quantapix/qagents-public)         | Umbrella — the redacted `CLAUDE.md` graph that governs AI-assisted authorship across the framework. The "how the practice runs" companion.                                                                              | public since 2026-06-01; refreshed per release run |
 | [`qdonating-public`](https://github.com/quantapix/qdonating-public)     | Redacted slice of the public donation drive: pitch, deliverable promises, monthly ledgers, weekly digests. Six-month window 2026-06-01 → 2026-12-01.                                                                    | public since 2026-06-01; refreshed per release run |
 | [`qexplaining-public`](https://github.com/quantapix/qexplaining-public) | 50-video explainer arc (5 topics × 10 subjects), AI-narrated, brand-synced with the two product sites. The "convey how it works" companion, scoped to the pre-beta window.                                    | refreshed per release run        |
-| [`qnarre-public`](https://github.com/quantapix/qnarre-public)           | Redacted legal-domain slice backing the **Qnarre** product: Lean4 axiom set for civil RICO + §§ 1981/1983/1985(3) + Title VI, with predicate stubs, a thin driver, and the full-U.S.-Code axiomatization program.       | public since 2026-06-01; refreshed per release run |
-| [`qresev-public`](https://github.com/quantapix/qresev-public)           | Redacted financial-domain umbrella backing the **Qresev** product: the Lean4 evaluator (TREND / MOMENTUM / OPTIONS-RISK / SECTOR / DRAWDOWN) plus the market-inspection and portfolio-management surfaces that feed it. | public since 2026-06-01; refreshed per release run |
-| [`qstudying-public`](https://github.com/quantapix/qstudying-public)     | Lean4 expert-track focus areas + OSS contribution targets that back the proving and accounting kernels. The "where to read, what to write down" companion.                                                              | refreshed per release run        |
+| [`qnarre-public`](https://github.com/quantapix/qnarre-public)           | Redacted legal-domain slice backing the **Qnarre** product.| public since 2026-06-01; refreshed per release run |
+| [`qresev-public`](https://github.com/quantapix/qresev-public)           | Redacted financial-domain umbrella backing the **Qresev** product. | public since 2026-06-01; refreshed per release run |
+| [`qstudying-public`](https://github.com/quantapix/qstudying-public)     | Lean4 expert-track focus areas that back the proving and accounting kernels. The "where to read, what to write down" companion.                                                              | refreshed per release run        |
 
 The two products' own repositories will join this list when they ship.
 
@@ -166,13 +153,11 @@ vs. code-class:
 - **MIT** (content-class — prose, plans, READMEs that happen to embed
   short code snippets): `quantapix` (this org-profile repo),
   `qstudying-public`, `qexplaining-public`, `qdonating-public`.
-- **Apache-2.0** (code-class — Lean axiom sets, predicate stubs,
-  drivers, framework code redacted for public consumption):
-  `qnarre-public`, `qresev-public`.
+- **Apache-2.0** (code-class): `qnarre-public`, `qresev-public`.
 - **Both**: `qagents-public` is dual-licensed — Apache-2.0 for the code
   lane, MIT for the prose and AI-agentic-workflow lane. It ships `LICENSE`
   (Apache-2.0) alongside `LICENSE-MIT`.
 
 Content-class repos ship a top-level `LICENSE`; the two code-class repos
 ship a top-level `LICENSE.txt`. The filename split is load-bearing inside
-the staging tree; the live repos preserve it on push.
+the staging tree.
