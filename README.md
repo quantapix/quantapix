@@ -82,15 +82,12 @@ working repository's activities, refreshed when a release run lands rather
 than on a fixed weekly schedule — gaps of two to four weeks have happened.
 Each repo's own commit history is the authority on when it last moved.
 
-The 2026-06-01 → 2026-12-01 window is also the window of a **public
-donation drive** backing the framework. The drive funds four exclusive-use
-buckets: an AI-assistant subscription that carries the engineering work — see
-[`qdonating-public`](https://github.com/quantapix/qdonating-public)
-for the per-bucket breakdown — a legal-research MCP subscription, AWS
-billing, and federal docketing fees. The drive does not gate the work;
-it caps the rate at which the four fixed costs eat into non-engineering
-time. The work, including the public-repo refresh cadence, runs whether
-or not the drive funds it.
+The 2026-06-01 → 2026-12-01 window was also the window of a **public
+donation drive** backing the framework. The drive window has closed. No
+donated funds were received. Its terms, monthly ledgers and weekly digests
+remain public in
+[`qdonating-public`](https://github.com/quantapix/qdonating-public). Work
+continues; no donated funds are involved.
 
 ## Help axiomatize the U.S. Code, in the age of AI
 
@@ -124,7 +121,7 @@ discover it.
 | Repo                                                                    | Role                                                                                                                                                                                                                    | Cadence                          |
 | ----------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------- |
 | [`qagents-public`](https://github.com/quantapix/qagents-public)         | Umbrella — the redacted `CLAUDE.md` graph that governs AI-assisted authorship across the framework. The "how the practice runs" companion.                                                                              | public since 2026-06-01; refreshed per release run |
-| [`qdonating-public`](https://github.com/quantapix/qdonating-public)     | Redacted slice of the public donation drive: pitch, deliverable promises, monthly ledgers, weekly digests. Six-month window 2026-06-01 → 2026-12-01.                                                                    | public since 2026-06-01; refreshed per release run |
+| [`qdonating-public`](https://github.com/quantapix/qdonating-public)     | Redacted slice of the public donation drive: pitch, deliverable promises, monthly ledgers, weekly digests. Six-month window 2026-06-01 → 2026-12-01.                                                                    | public since 2026-06-01 |
 | [`qexplaining-public`](https://github.com/quantapix/qexplaining-public) | 50-video explainer arc (5 topics × 10 subjects), AI-narrated, brand-synced with the two product sites. The "convey how it works" companion, scoped to the pre-beta window.                                    | refreshed per release run        |
 | [`qnarre-public`](https://github.com/quantapix/qnarre-public)           | Redacted legal-domain slice backing the **Qnarre** product.| public since 2026-06-01; refreshed per release run |
 | [`qresev-public`](https://github.com/quantapix/qresev-public)           | Redacted financial-domain umbrella backing the **Qresev** product. | public since 2026-06-01; refreshed per release run |
@@ -142,8 +139,8 @@ them, and the runs are not weekly.
 
 [github.com/quantapix](https://github.com/quantapix) is the only contact channel —
 issues on the repos above. Discussions are not enabled, so an issue is the way
-in. There is no contact email: routing here keeps every question, including
-drive questions, answerable in public.
+in. There is no contact email: routing here keeps every question answerable
+in public.
 
 ## License
 
